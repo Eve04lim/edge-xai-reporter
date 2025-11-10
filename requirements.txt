@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+matplotlib==3.8.4
+streamlit==1.36.0
+joblib==1.3.2
+# TinyML / TFLite (どちらか片方でOK)
+tensorflow-cpu>=2.15,<2.18
+# ランタイム軽量派は下記（Raspberry Pi等）
+# tflite-runtime は環境別ホイールのため手動インストール推奨
+# tflite-runtime

@@ -1,0 +1,9 @@
+# Development dependencies (ASCII only; safe for Windows cp932)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# NOTE:
+# We intentionally do NOT include "-r requirements.txt" here to avoid
+# Windows cp932 decode errors when requirements.txt contains non-ASCII.
+# Install main dependencies separately:
+#   pip install -r requirements.txt
